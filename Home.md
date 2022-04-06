@@ -7,8 +7,10 @@
 ## 必要な環境
 
 ### Linux/Unix動作環境
-    * Windowsの場合、WSL2（Windows上で動く仮想Linux）をインストール
-    * Macの場合、Homebrew（パッケージ管理ツール）をインストール
+
+* Windowsの場合、WSL2（Windows上で動く仮想Linux）をインストール
+* Macの場合、Homebrew（パッケージ管理ツール）をインストール
+
 ### Git環境
 
 ### GitHubアカウント
